@@ -5,5 +5,5 @@ import org.springframework.stereotype.Service;
 
 @Service
 public interface UserService {
-    public User findById(Integer id);
+    User findById(Integer id);
 }
